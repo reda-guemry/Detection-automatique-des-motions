@@ -19,4 +19,8 @@ env/
 .vscode/
 .idea/
 
+# Jupyter and OS trash
+.ipynb_checkpoints/
+.Trash-1000/
+
 
